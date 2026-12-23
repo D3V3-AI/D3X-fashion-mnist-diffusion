@@ -1,0 +1,22 @@
+# Everything that defines one training run. A copy is saved in the run folder.
+
+name: diffusion-base32      # the run folder is runs/<name>/
+seed: 0                     # fixes the weights, the noise and the data order
+
+# data and training
+epochs: 20
+batch_size: 128
+learning_rate: 0.001
+drop_label_chance: 0.1      # share of images trained without their class label
+
+# model size
+base_channels: 32           # 32 / 64 / 128 channels at the three levels
+cond_dim: 128               # size of the step + class condition vector
+
+# noise schedule
+timesteps: 1000
+beta_start: 0.0001
+beta_end: 0.02
+
+# logging
+log_every: 100              # print the loss every this many steps

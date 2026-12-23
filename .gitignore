@@ -1,0 +1,6 @@
+data/*
+runs/*
+!data/.gitkeep
+!runs/.gitkeep
+.venv/
+__pycache__/
